@@ -1,0 +1,108 @@
+INSERT INTO socio (name, category)
+VALUES
+-- Visual Arts
+('On the Spot Poster Making', 'Visual Arts'),
+('Pencil Drawing', 'Visual Arts'),
+('Charcoal Rendering', 'Visual Arts'),
+('Painting', 'Visual Arts'),
+('Photo Contest', 'Visual Arts'),
+
+-- Music
+('Piano', 'Music'),
+('Violin', 'Music'),
+('Classical Guitar', 'Music'),
+('Banduria', 'Music'),
+('Live Band', 'Music'),
+('Vocal Solo (Kundiman)', 'Music'),
+('Vocal Duet', 'Music'),
+('Pop Solo', 'Music'),
+
+-- Dance
+('Contemporary Dance', 'Dance'),
+('Street Dance', 'Dance'),
+
+-- Dramatic Arts
+('Short and Sweet Play (Dialogue)', 'Dramatic Arts'),
+('Short and Sweet Play (Musical)', 'Dramatic Arts'),
+('Radio Drama', 'Dramatic Arts'),
+
+-- Special Category
+('Mr. PASUC', 'Special Category'),
+('Ms. PASUC', 'Special Category'),
+('Essay Writing', 'Special Category'),
+('Extemporaneous Speech', 'Special Category'),
+('Quiz Bee', 'Special Category'),
+('Story Telling', 'Special Category');
+
+
+INSERT INTO sports (name, category) VALUES
+-- Basketball
+('Basketball (Men)', ''),
+('Basketball (Women)', ''),
+
+-- Athletics
+('Athletics (Men)', '100m'),
+('Athletics (Women)', '100m'),
+('Athletics (Men)', '200m'),
+('Athletics (Women)', '200m'),
+('Athletics (Men)', '300m'),
+('Athletics (Women)', '300m'),
+('Athletics (Men)', '400m'),
+('Athletics (Women)', '400m'),
+('Athletics (Men)', '1500m'),
+('Athletics (Women)', '1500m'),
+
+-- Arnis
+('Arnis (Men)', ''),
+('Arnis (Women)', ''),
+
+-- Archery
+('Archery (Men)', ''),
+('Archery (Women)', ''),
+
+-- Badminton
+('Badminton (Men)', 'Singles'),
+('Badminton (Women)', 'Singles'),
+('Badminton (Men)', 'Doubles'),
+('Badminton (Women)', 'Doubles'),
+
+-- Baseball & Softball
+('Baseball', ''),
+('Softball', ''),
+
+-- Volleyball
+('Volleyball (Men)', ''),
+('Volleyball (Women)', ''),
+
+-- Beach Volleyball
+('Beach Volleyball (Men)', ''),
+('Beach Volleyball (Women)', ''),
+
+-- Chess
+('Chess (Men)', ''),
+('Chess (Women)', ''),
+
+-- Futsal & Football
+('Futsal', ''),
+('Football', ''),
+
+-- Lawn Tennis
+('Lawn Tennis (Men)', ''),
+('Lawn Tennis (Women)', ''),
+
+-- Esports
+('Mobile Legends', ''),
+('Call of Duty Mobile', ''),
+
+-- Martial Arts
+('Taekwondo', ''),
+('Pencak Silat', ''),
+
+-- Table Tennis
+('Table Tennis (Men)', ''),
+('Table Tennis (Women)', ''),
+
+-- Sepak Takraw
+('Sepak Takraw', '');
+
+

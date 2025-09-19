@@ -1,0 +1,55 @@
+CRAETE intramurals_db;
+USE intramurals_db;
+CREATE TABLE sports (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  category VARCHAR(100),
+  status VARCHAR(20) DEFAULT 'active'
+);
+
+CREATE TABLE socio (
+    event_id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100)NOT null,
+    category VARCHAR(50) NOT NULL,
+    venue VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE teams (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100),
+  color VARCHAR(10),
+  totalScore INT DEFAULT 0,
+  matchesPlayed INT DEFAULT 0,
+  wins INT DEFAULT 0,
+  losses INT DEFAULT 0
+);
+
+CREATE TABLE admins (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE matches (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  sportId INT,
+  team1Id INT,
+  team2Id INT,
+  date DATETIME,
+  venue VARCHAR(150),
+  status VARCHAR(20) DEFAULT 'scheduled',
+  score1 INT DEFAULT 0,
+  score2 INT DEFAULT 0,
+  FOREIGN KEY (sportId) REFERENCES sports(id) ON DELETE CASCADE,
+  FOREIGN KEY (team1Id) REFERENCES teams(id) ON DELETE CASCADE,
+  FOREIGN KEY (team2Id) REFERENCES teams(id) ON DELETE CASCADE
+);
+
+CREATE TABLE events (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  socioId INT NOT NULL,
+  teamId INT NOT NULL,
+  rank INT DEFAULT NULL,
+  FOREIGN KEY (socioId) REFERENCES socio(id),
+  FOREIGN KEY (teamId) REFERENCES teams(id)
+);
